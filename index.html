@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SMIS — Single File Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>University SMIS— Single File Demo</h1>
+      <div class="small muted">Demo: browser-only, data in localStorage</div>
+    </div>
+    <div class="top-actions">
+      <div id="userArea" class="small muted">Not signed in</div>
+      <button id="resetBtn" class="link-button small" title="Reset demo data">Reset Data</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section id="main" class="card">
+      <!-- main dynamic content injected here -->
+    </section>
+
+    <aside class="card">
+      <div id="authBox"></div>
+      <hr/>
+      <div id="myEnrollmentsBox"></div>
+    </aside>
+  </main>
+
+  <footer>Tip: create user with email <code>admin@uni.edu</code> to access admin tools (auto-seeded password: <code>admin</code>)</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
